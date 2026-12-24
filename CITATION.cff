@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper below."
+title: "Hight_et_al_2026_eLife: analysis code for cortical encoding of acoustic and electrical cochlear stimulation"
+authors:
+  - family-names: Hight
+    given-names: Ariel Edward
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+license: MIT
+repository-code: "https://github.com/ahight12/Hight_et_al_2026_eLife"
+year: 2026
+preferred-citation:
+  type: article
+  title: "Distinct cortical encoding of acoustic and electrical cochlear stimulation"
+  authors:
+    - family-names: Hight
+      given-names: Ariel Edward
+    - family-names: Insanally
+      given-names: Michele N
+    - family-names: Scarpa
+      given-names: Julia K
+    - family-names: Cheng
+      given-names: Yew-Song
+    - family-names: Trumpis
+      given-names: Michael
+    - family-names: Viventi
+      given-names: Jonathan
+    - family-names: Svirsky
+      given-names: Mario A
+    - family-names: Froemke
+      given-names: Robert C
+  journal: eLife
+  year: 2026
